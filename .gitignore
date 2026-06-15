@@ -1,0 +1,38 @@
+# Секреты и сессии
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+ENV/
+
+# Сгенерированные отчёты (кроме .gitkeep)
+reports/*
+!reports/.gitkeep
+
+# Python-кеши
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Логи
+*.log
+
+# Локальная конфигурация Claude Code / SDK
+.claude/
